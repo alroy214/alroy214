@@ -1,0 +1,34 @@
+name: Kernel candidate triage
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/kernel-candidate-triage.yml'
+      - '.github/scripts/kernel-candidate-triage.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned scanner
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          version=8.27.2
+          base="https://github.com/gitleaks/gitleaks/releases/download/v$version"
+          curl --fail --silent --show-error --location "$base/gitleaks_${version}_linux_x64.tar.gz" -o "gitleaks_${version}_linux_x64.tar.gz"
+          curl --fail --silent --show-error --location "$base/gitleaks_${version}_checksums.txt" -o checksums.txt
+          grep " gitleaks_${version}_linux_x64.tar.gz$" checksums.txt | sha256sum --check
+          tar -xzf "gitleaks_${version}_linux_x64.tar.gz" gitleaks
+          sudo install -m 0755 gitleaks /usr/local/bin/gitleaks
+          command -v pdftotext >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+          gitleaks version
+      - name: Classify redacted findings
+        run: python3 .github/scripts/kernel-candidate-triage.py
