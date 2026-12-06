@@ -1,0 +1,47 @@
+name: Public repository privacy audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/public-privacy-audit.yml'
+      - '.github/scripts/public-privacy-audit.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        repositories:
+          - 'samsung-exynos9820'
+          - 'XKik XKik-1 X-Shock FirefdsKit XKik-Refreshed'
+          - 'whatsapp-desktop-dark israel-covid19-data quickstart-android-java lottie-android Vitrin'
+          - 'Space-Invaders ex1-webapps haskel-4 tests-99 shapeofhue'
+          - 'Flick-n-Scroll Ramen IOT-Pill-Dispenser trinity Scan'
+          - 'smartphone-store ecommerce-store AutoLocation AutoLocationLegacy'
+          - 'MouseVolume CustomCursor Pointify alroy214'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned scanner
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          version=8.27.2
+          base="https://github.com/gitleaks/gitleaks/releases/download/v$version"
+          curl --fail --silent --show-error --location "$base/gitleaks_${version}_linux_x64.tar.gz" -o "gitleaks_${version}_linux_x64.tar.gz"
+          curl --fail --silent --show-error --location "$base/gitleaks_${version}_checksums.txt" -o checksums.txt
+          grep " gitleaks_${version}_linux_x64.tar.gz$" checksums.txt | sha256sum --check
+          tar -xzf "gitleaks_${version}_linux_x64.tar.gz" gitleaks
+          sudo install -m 0755 gitleaks /usr/local/bin/gitleaks
+          command -v pdftotext >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+          gitleaks version
+      - name: Read-only audit
+        env:
+          REPOSITORIES: ${{ matrix.repositories }}
+        run: python3 .github/scripts/public-privacy-audit.py $REPOSITORIES
