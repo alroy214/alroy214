@@ -1,0 +1,26 @@
+name: Encrypted privacy recovery backup
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/encrypted-privacy-backup.yml'
+permissions:
+  contents: read
+jobs:
+  backup:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and encrypt Git bundles
+        run: bash .github/scripts/encrypted-privacy-backup.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: encrypted-privacy-backups
+          path: ${{ runner.temp }}/encrypted-privacy-backups/
+          retention-days: 30
+          if-no-files-found: error
+          compression-level: 0
