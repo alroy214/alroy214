@@ -20,7 +20,9 @@ I build Android applications and practical tools, with an interest in system int
 | **[Flick-n-Scroll](https://github.com/alroy214/Flick-n-Scroll)** | Native photo gallery with pagination, image loading and caching. | Java, Android, Glide |
 | **[Scan](https://github.com/alroy214/Scan)** | Camera-frame processing, face detection and coordinate-aware overlays. | Kotlin, Android, ML Kit |
 
-Earlier projects are presented as prototypes and learning projects; their original dependencies may require updates.
+| **[XKik](https://github.com/alroy214/XKik)** | Historical open-source fork of an Xposed module for Kik, exploring Android runtime hooks and interface customization. | Java, Android, Xposed |
+
+Earlier projects include prototypes, learning projects and open-source forks; their original dependencies may require updates.
 
 ## Technical focus
 
