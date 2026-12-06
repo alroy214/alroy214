@@ -1,27 +1,27 @@
 # Eitan Alroy
 
-**Android engineer | Native mobile development | Kotlin & Java**
+**Android engineer · Native applications & platform integration · Kotlin / Java**
 
-I build Android applications and practical tools, with an interest in system integrations, intuitive interfaces, camera-based applications, and embedded systems.
+I build native Android applications and explore how software interacts with the underlying platform, from system APIs and runtime hooks to camera processing, custom rendering and connected hardware. My work spans application architecture, device-specific integrations and build and release tooling.
 
-## Current Android projects
+## Current projects
 
-| Project | What it does | Status |
+| Project | Engineering focus | Status |
 | :--- | :--- | :--- |
-| **[Pointify](https://github.com/alroy214/Pointify)** | Custom native mouse pointers for supported Samsung Android devices, with a visual pointer editor and local design library. | Development preview |
-| **[MouseVolume](https://github.com/alroy214/MouseVolume)** | Lightweight volume-control launchers designed for Samsung mouse-button shortcuts and Multi Control. | [Releases](https://github.com/alroy214/MouseVolume/releases) |
+| **[Pointify](https://github.com/alroy214/Pointify)** | Samsung OEM pointer integration using native PointerIcon APIs, with density-aware bitmap rendering, configurable hotspots and a persistent design library. Avoids accessibility-based input capture and overlay cursors. | Development preview |
+| **[MouseVolume](https://github.com/alroy214/MouseVolume)** | Stateless Android volume-control activities that bridge Samsung mouse-button app shortcuts with AudioManager. Three build variants support different launcher and shortcut behaviors without a background service. | [Releases](https://github.com/alroy214/MouseVolume/releases) |
 
 ## Selected earlier work
 
-| Project | What it explores | Technologies |
+| Project | Engineering focus | Technologies |
 | :--- | :--- | :--- |
-| **[IoT Pill Dispenser Monitor](https://github.com/alroy214/IOT-Pill-Dispenser)** | Connected hardware prototype with sensor-based monitoring and accessible feedback. | Arduino, C++, ESP8266 |
-| **[Ramen](https://github.com/alroy214/Ramen)** | Hackathon prototype for a shared restaurant experience, including scanning, menu browsing and billing screens. | Java, AndroidX, ZXing |
-| **[Flick-n-Scroll](https://github.com/alroy214/Flick-n-Scroll)** | Native photo gallery with pagination, image loading and caching. | Java, Android, Glide |
-| **[Scan](https://github.com/alroy214/Scan)** | Camera-frame processing, face detection and coordinate-aware overlays. | Kotlin, Android, ML Kit |
-| **[XKik](https://github.com/alroy214/XKik)** | Open-source contribution to a historical Xposed module for Kik: customizable chat backgrounds and randomized image selection via Android runtime hooks. | Java, Android, Xposed |
+| **[IoT Pill Dispenser Monitor](https://github.com/alroy214/IOT-Pill-Dispenser)** | Embedded monitoring prototype combining filtered capacitive and temperature measurements, time-based compartment logic, local audio/LED feedback and cloud notifications. | Arduino, C++, ESP8266 |
+| **[Ramen](https://github.com/alroy214/Ramen)** | Native Android hackathon prototype integrating camera-based code scanning with menu search, participant management and billing interfaces. | Java, AndroidX, ZXing |
+| **[Flick-n-Scroll](https://github.com/alroy214/Flick-n-Scroll)** | Photo gallery prototype with scroll-triggered API pagination, background JSON retrieval, UI-thread updates and Glide-backed image loading. | Java, Android, Glide |
+| **[Scan](https://github.com/alroy214/Scan)** | Camera-frame face detection pipeline with background processing, busy-frame dropping and rotation-, scale- and lens-aware coordinate transforms for visual overlays. | Kotlin, Android, ML Kit |
+| **[XKik](https://github.com/alroy214/XKik)** | Open-source contribution to an Xposed module: configurable chat backgrounds and randomized image selection, spanning settings, visual configuration and runtime hooks. | Java, Android, Xposed |
 
-Earlier projects include prototypes, learning projects and open-source forks; their original dependencies may require updates.
+Earlier work includes academic and hackathon prototypes, technical experiments and open-source contributions. Historical dependencies and device compatibility may require updates.
 
 ## Technical focus
 
@@ -31,5 +31,4 @@ Earlier projects include prototypes, learning projects and open-source forks; th
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-Native Android development • System integrations • Camera and computer vision • Embedded prototyping
-
+Native Android architecture · Platform and OEM APIs · Custom rendering and input · Camera and computer vision · Embedded systems · Build and release automation
