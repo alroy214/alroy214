@@ -8,7 +8,7 @@ I build native Android applications and explore how software interacts with the 
 
 | Project | Engineering focus | Status |
 | :--- | :--- | :--- |
-| **[Pointify](https://github.com/alroy214/Pointify)** | Samsung OEM pointer integration using native PointerIcon APIs, with density-aware bitmap rendering, configurable hotspots and a persistent design library. Avoids accessibility-based input capture and overlay cursors. | Development preview |
+| **[Pointify](https://github.com/alroy214/Pointify)** | Samsung OEM pointer integration using native PointerIcon APIs, with density-aware bitmap rendering, configurable hotspots and a persistent design library. Avoids accessibility-based input capture and overlay cursors. | [Experimental APKs](https://github.com/alroy214/Pointify/releases) |
 | **[MouseVolume](https://github.com/alroy214/MouseVolume)** | Stateless Android volume-control activities that bridge Samsung mouse-button app shortcuts with AudioManager. Three build variants support different launcher and shortcut behaviors without a background service. | [Releases](https://github.com/alroy214/MouseVolume/releases) |
 
 ## Selected earlier work
