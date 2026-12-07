@@ -15,6 +15,7 @@ I build native Android applications and explore how software interacts with the 
 
 | Project | Engineering focus | Technologies |
 | :--- | :--- | :--- |
+| **[XKik-Refreshed](https://github.com/alroy214/XKik-Refreshed)** | Historical Kik customization project with an Android configuration UI, Room persistence and Xposed hooks for app resources, UI and camera behavior. | Java, AndroidX, Room, Xposed |
 | **[IoT Pill Dispenser Monitor](https://github.com/alroy214/IOT-Pill-Dispenser)** | Embedded monitoring prototype combining filtered capacitive and temperature measurements, time-based compartment logic, local audio/LED feedback and cloud notifications. | Arduino, C++, ESP8266 |
 | **[Ramen](https://github.com/alroy214/Ramen)** | Native Android hackathon prototype integrating camera-based code scanning with menu search, participant management and billing interfaces. | Java, AndroidX, ZXing |
 | **[Flick-n-Scroll](https://github.com/alroy214/Flick-n-Scroll)** | Photo gallery prototype with scroll-triggered API pagination, background JSON retrieval, UI-thread updates and Glide-backed image loading. | Java, Android, Glide |
