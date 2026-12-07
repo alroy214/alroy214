@@ -21,6 +21,7 @@ I build native Android applications and explore how software interacts with the 
 | **[Flick-n-Scroll](https://github.com/alroy214/Flick-n-Scroll)** | Photo gallery prototype with scroll-triggered API pagination, background JSON retrieval, UI-thread updates and Glide-backed image loading. | Java, Android, Glide |
 | **[Scan](https://github.com/alroy214/Scan)** | Camera-frame face detection pipeline with background processing, busy-frame dropping and rotation-, scale- and lens-aware coordinate transforms for visual overlays. | Kotlin, Android, ML Kit |
 | **[XKik](https://github.com/alroy214/XKik)** | Open-source contribution to an Xposed module: configurable chat backgrounds and randomized image selection, spanning settings, visual configuration and runtime hooks. | Java, Android, Xposed |
+| **[Space Invaders](https://github.com/alroy214/Space-Invaders)** | Object-oriented arcade game with a separate reusable infrastructure layer for input, collisions, animation, audio and screen management. | C# |
 
 Earlier work includes academic and hackathon prototypes, technical experiments and open-source contributions. Historical dependencies and device compatibility may require updates.
 
