@@ -12,13 +12,13 @@ The goal was to let people design a mouse pointer and use it across apps on supp
 
 **Evidence:** [App and compatibility notes](https://github.com/alroy214/Pointify#compatibility) · [Signed releases](https://github.com/alroy214/Pointify/releases)
 
-## 02 · Design for failure before shipping
+## 02 · Publish the recipe, not the image
 
 **[Pointify Community](https://github.com/alroy214/Pointify/pull/114) · In development**
 
-The challenge was sharing custom cursors without turning the community into a general image upload service. The design makes the server accept a narrowly defined, validated recipe rather than an arbitrary PNG or GIF. A trusted renderer creates the public asset. Local emulator tests exercise the input contract and direct-write restrictions. Shared server-side quotas and failover are part of the design, not claims about a live deployment.
+How do you let people share an animated cursor without running a general-purpose image host? I changed what gets uploaded: Pointify sends a recipe for the cursor, not a file. A server recreates the PNG or GIF from that recipe, so visitors can see the result without installing the model. The design uses a fast primary renderer, a queued backup and one shared quota, so changing servers doesn't change the rules.
 
-**Evidence:** [Draft implementation and verification notes](https://github.com/alroy214/Pointify/pull/114) · [Android CI example](https://github.com/alroy214/Pointify/actions/runs/48684181466)
+**Evidence:** [Implementation and emulator tests](https://github.com/alroy214/Pointify/pull/114)
 
 ## 03 · Keep interactive pipelines responsive
 
@@ -32,7 +32,7 @@ Camera frames arrive faster than face detection can always process them. Rather 
 
 **[Vuelty](https://github.com/alroy214/Vuelty) · Early Android preview**
 
-A trip calendar needs to keep plans editable without inventing facts. Vuelty uses a native Kotlin and Jetpack Compose calendar, and its local text import leaves missing arrival times unspecified. The project includes an interactive web reference and a GitHub Actions workflow that builds, tests and exports a debug APK. Live booking is outside the current preview.
+A trip calendar needs to keep plans editable without inventing facts. Vuelty uses a native Kotlin and Jetpack Compose calendar, and its local text import leaves missing arrival times unspecified. The project includes an interactive web reference and a GitHub Actions workflow that builds, tests and exports a debug APK.
 
 **Evidence:** [Project and preview scope](https://github.com/alroy214/Vuelty#readme)
 
