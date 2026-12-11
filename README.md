@@ -34,3 +34,7 @@ Earlier work includes academic and hackathon prototypes, technical experiments a
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 Native Android architecture · Platform and OEM APIs · Custom rendering and input · Camera and computer vision · Embedded systems · Build and release automation
+
+---
+
+[**Engineering Portfolio** · Capabilities and case studies](./CAPABILITIES.md)
