@@ -9,12 +9,13 @@ I build native Android applications and explore how software interacts with the 
 | Project | Engineering focus | Status |
 | :--- | :--- | :--- |
 | **[Pointify](https://github.com/alroy214/Pointify)** | Samsung OEM pointer integration using native PointerIcon APIs, with density-aware bitmap rendering, configurable hotspots and a persistent design library. Avoids accessibility-based input capture and overlay cursors. | [Experimental APKs](https://github.com/alroy214/Pointify/releases) |
-| **[MouseVolume](https://github.com/alroy214/MouseVolume)** | Stateless Android volume-control activities that bridge Samsung mouse-button app shortcuts with AudioManager. Three build variants support different launcher and shortcut behaviors without a background service. | [Releases](https://github.com/alroy214/MouseVolume/releases) |
+| **[Vuelty](https://github.com/alroy214/Vuelty)** | Native Android trip planner built around an editable calendar. Uses natural-language requests to plan days and weeks, finds activities and places to stay online, and lets travelers review proposals before changing their schedule. | [In development](https://github.com/alroy214/Vuelty) |
 
 ## Selected earlier work
 
 | Project | Engineering focus | Technologies |
 | :--- | :--- | :--- |
+| **[MouseVolume](https://github.com/alroy214/MouseVolume)** | Stateless Android volume-control activities that bridge Samsung mouse-button app shortcuts with AudioManager. Three build variants support different launcher and shortcut behaviors without a background service. | Android, AudioManager, Samsung shortcuts |
 | **[XKik-Refreshed](https://github.com/alroy214/XKik-Refreshed)** | Historical Kik customization project with an Android configuration UI, Room persistence and Xposed hooks for app resources, UI and camera behavior. | Java, AndroidX, Room, Xposed |
 | **[IoT Pill Dispenser Monitor](https://github.com/alroy214/IOT-Pill-Dispenser)** | Embedded monitoring prototype combining filtered capacitive and temperature measurements, time-based compartment logic, local audio/LED feedback and cloud notifications. | Arduino, C++, ESP8266 |
 | **[Ramen](https://github.com/alroy214/Ramen)** | Native Android hackathon prototype integrating camera-based code scanning with menu search, participant management and billing interfaces. | Java, AndroidX, ZXing |
