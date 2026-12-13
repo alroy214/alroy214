@@ -15,7 +15,7 @@ I build native Android applications and explore how software interacts with the 
 
 | Project | Engineering focus | Technologies |
 | :--- | :--- | :--- |
-| **[MouseVolume](https://github.com/alroy214/MouseVolume)** | Stateless Android volume-control activities that bridge Samsung mouse-button app shortcuts with AudioManager. Three build variants support different launcher and shortcut behaviors without a background service. | Android, AudioManager, Samsung shortcuts |
+| **[MouseVolume](https://github.com/alroy214/MouseVolume)** | Two one-tap Android shortcuts to raise or lower media volume. Each uses AudioManager and exits immediately, without a background service. | Kotlin, Android, AudioManager |
 | **[XKik-Refreshed](https://github.com/alroy214/XKik-Refreshed)** | Historical Kik customization project with an Android configuration UI, Room persistence and Xposed hooks for app resources, UI and camera behavior. | Java, AndroidX, Room, Xposed |
 | **[IoT Pill Dispenser Monitor](https://github.com/alroy214/IOT-Pill-Dispenser)** | Embedded monitoring prototype combining filtered capacitive and temperature measurements, time-based compartment logic, local audio/LED feedback and cloud notifications. | Arduino, C++, ESP8266 |
 | **[Ramen](https://github.com/alroy214/Ramen)** | Native Android hackathon prototype integrating camera-based code scanning with menu search, participant management and billing interfaces. | Java, AndroidX, ZXing |
