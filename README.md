@@ -10,7 +10,7 @@ I build native Android applications and explore how software interacts with the 
 | :--- | :--- | :--- |
 | **[Pointify](https://github.com/alroy214/Pointify)** | Samsung OEM pointer integration using native PointerIcon APIs, with density-aware bitmap rendering, configurable hotspots and a persistent design library. Avoids accessibility-based input capture and overlay cursors. | [Experimental APKs](https://github.com/alroy214/Pointify/releases) |
 | **[Vuelty](https://github.com/alroy214/Vuelty)** | Native Android trip planner built around an editable calendar. Uses natural-language requests to plan days and weeks, finds activities and places to stay online, and lets travelers review proposals before changing their schedule. | [In development](https://github.com/alroy214/Vuelty) |
-| **[BeatDrop](https://github.com/alroy214/BeatDrop)** | Native Android app that makes sharing videos quick and easy, with local media selection and timestamp-based recipient matching for events. Planned Google Photos and WhatsApp integrations simplify link sharing and delivery. | [In development](https://github.com/alroy214/BeatDrop) |
+| **[BeatDrop](https://github.com/alroy214/BeatDrop)** | Native Android app for quick and easy video sharing: mark recordings, assign recipients and streamline delivery. Planned Google Photos and WhatsApp integrations, with timestamp matching for older recordings. | [In development](https://github.com/alroy214/BeatDrop) |
 
 ## Selected earlier work
 
