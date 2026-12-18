@@ -36,4 +36,14 @@ A trip calendar needs to keep plans editable without inventing facts. Vuelty use
 
 **Evidence:** [Project and preview scope](https://github.com/alroy214/Vuelty#readme)
 
+## 05 · Keep video delivery under the user's control
+
+**[BeatDrop](https://github.com/alroy214/BeatDrop) · Android preview**
+
+BeatDrop helps people organize and share event clips recorded with their usual camera. Start an event, mark the videos you want, and share them through Android. For older recordings, a prototype uses timestamps in an imported self-chat to suggest local clips. A timestamp is only a hint: the app shows the candidates and asks you to confirm the exact file before sharing.
+
+The Google Drive and QR prototypes separate three actions: uploading a private copy, creating a shareable link, and making it available to a recipient. Installed Android tests with synthetic Drive responses verified that recreating the screen does not repeat an upload, and that a pending QR shows no link until one is explicitly published. These are test results, not a claim of live Drive verification or automatic delivery. The roadmap covers sharing Drive links by QR, email, WhatsApp and Instagram.
+
+**Evidence:** [Android preview](https://github.com/alroy214/BeatDrop#readme) · [Clip review and sharing](https://github.com/alroy214/BeatDrop/pull/53) · [Drive and QR test evidence](https://github.com/alroy214/BeatDrop/pull/50)
+
 [Back to my GitHub profile](https://github.com/alroy214)
